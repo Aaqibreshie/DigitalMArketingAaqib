@@ -5,7 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact Us | Elevate Marketing Agency</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    
+    <script
+      async
+      src="https://www.googletagmanager.com/gtm.js?id=GTM-WRZF8WW9"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+    </script>
   </head>
   <body class="bg-gray-50 flex flex-col min-h-screen">
     <!-- Navigation -->
@@ -162,11 +172,11 @@
 
     <script>
       // Pre-select the service dropdown if a query parameter is present (e.g., ?service=seo)
-      document.addEventListener("DOMContentLoaded", function () {
+      document.addEventListener('DOMContentLoaded', function () {
         const urlParams = new URLSearchParams(window.location.search);
-        const serviceParam = urlParams.get("service");
+        const serviceParam = urlParams.get('service');
         if (serviceParam) {
-          const selectElement = document.getElementById("service");
+          const selectElement = document.getElementById('service');
           if (selectElement) {
             selectElement.value = serviceParam;
           }
